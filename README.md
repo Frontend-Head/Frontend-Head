@@ -10,6 +10,23 @@
 </a>
 </p>
 
+</div>
+
+---
+
+## About me
+
+I'm a fullstack developer. I enjoy digging into new topics and just trying
+things out.
+
+My interest in tech doesn't stop after work. I run a homelab, my smart
+home runs on Home Assistant, and I tinker with IoT and 3D printing.
+
+I also like automating anything that would otherwise be manual work, with
+scripts or small helper tools.
+
+<div align="center">
+
 ```text
       /\                 /\       
      /  \_______________/  \      
@@ -32,19 +49,6 @@
 ```
 
 </div>
-
----
-
-## About me
-
-I'm a fullstack developer. I enjoy digging into new topics and just trying
-things out.
-
-My interest in tech doesn't stop after work. I run a homelab, my smart
-home runs on Home Assistant, and I tinker with IoT and 3D printing.
-
-I also like automating anything that would otherwise be manual work, with
-scripts or small helper tools.
 
 ---
 
